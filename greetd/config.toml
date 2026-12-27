@@ -1,0 +1,10 @@
+# /etc/greetd/config.toml
+# Windows 11 / WinUI 3 Quickshell Graphical Greeter (Hyprland Lua 0.55+/0.57+)
+# Installed via: ./install.sh --install-greetd
+
+[terminal]
+vt = 1
+
+[default_session]
+command = "Hyprland -c /etc/greetd/win11/hyprland-greeter.lua"
+user = "greeter"

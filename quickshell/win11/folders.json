@@ -1,0 +1,10 @@
+[
+  {
+    "id": "folder_system",
+    "name": "System Tools",
+    "apps": [
+      "kitty",
+      "dolphin"
+    ]
+  }
+]

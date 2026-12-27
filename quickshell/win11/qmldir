@@ -1,0 +1,31 @@
+AcrylicSurface 1.0 AcrylicSurface.qml
+ActionCentre 1.0 ActionCentre.qml
+ActionSubPages 1.0 ActionSubPages.qml
+AltTabSwitcher 1.0 AltTabSwitcher.qml
+ClipboardHistory 1.0 ClipboardHistory.qml
+CommandPalette 1.0 CommandPalette.qml
+DesktopMenu 1.0 DesktopMenu.qml
+FocusManager 1.0 FocusManager.qml
+LockContext 1.0 LockContext.qml
+LockScreen 1.0 LockScreen.qml
+Magnifier 1.0 Magnifier.qml
+MediaCard 1.0 MediaCard.qml
+NotificationCentre 1.0 NotificationCentre.qml
+OsdPopup 1.0 OsdPopup.qml
+PolkitDialog 1.0 PolkitDialog.qml
+SettingsWindow 1.0 SettingsWindow.qml
+singleton ShellState 1.0 ShellState.qml
+SnapLayouts 1.0 SnapLayouts.qml
+SnippingTool 1.0 SnippingTool.qml
+SoundEngine 1.0 SoundEngine.qml
+StartMenu 1.0 StartMenu.qml
+SystemSync 1.0 SystemSync.qml
+TaskManager 1.0 TaskManager.qml
+TaskView 1.0 TaskView.qml
+Taskbar 1.0 Taskbar.qml
+TaskbarContextMenu 1.0 TaskbarContextMenu.qml
+TaskbarPreview 1.0 TaskbarPreview.qml
+singleton Theme 1.0 Theme.qml
+TrayOverflow 1.0 TrayOverflow.qml
+WallpaperAccent 1.0 WallpaperAccent.qml
+WidgetsBoard 1.0 WidgetsBoard.qml
